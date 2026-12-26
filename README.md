@@ -1,5 +1,5 @@
-![Desktop-264-Capture](https://raw.githubusercontent.com/wiseman-timelord/Desktop-264-Capture/refs/heads/main/media/project_banner.jpg)
-Statue: Beta - v1.14 is working great see Media section below.
+![Desktop-Capture-Win1011](https://raw.githubusercontent.com/wiseman-timelord/Desktop-264-Capture/refs/heads/main/media/project_banner.jpg)
+Statue: Beta - v1.14 is working great see Media section below. Awaiting rebrand to "Desktop-Capture-Win1011", pending completion of sibling project "Desktop-Capture-Nix25".
 
 ### Description
 x264 Desktop recording with multi-channel audio supposedly on Windows 8.1-10 with Python 3.7-3.12, but I test with windows 10 and python 3.12. Batch launched with menu for, install or run. Now with GUI since v1.02+, and text display in version 0.5. Having quality/optimal/HighCompression options for audio/video, having researched parameters behind simplified configuration. Intended to be used on secondary display, while recording primary display with default audio output plus default audio input, set through Windows, and then after recording, one would want to be editing raw footage later on the users own choice of video editor that supports, mp4 or mkv, file formats, and then after saving the final movie, when it is time to move on to creating a next video, one would be purging the raw recordings, in order to keep things tidy. 
